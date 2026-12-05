@@ -1,0 +1,13 @@
+{
+    "version":  "1.3.0",
+    "publishedAt":  "2026-12-05 14:35",
+    "notes":  "新增三合一自动更新：支持 GitHub Releases 免费在线自动检测（内置国内镜像回退与 SHA-256 强制校验）、局域网共享目录更新及离线本地补丁包一键原地升级；更新前自动安全分离 AutoCAD，完整保留 UserData 配置与 Exports 导出目录。",
+    "patchFile":  "GanhengWorkbench_Patch_v1.3.0.zip",
+    "patchSha256":  "a5d955e1feb60e1f887c34c87e900b6f518eac44bb4960a6465a616dcc685018",
+    "patchSizeBytes":  1875791,
+    "fullSetupFile":  "综合体_Setup_v1.3.0.exe",
+    "fullSetupSha256":  "0799740a1f3f41c492488df08ab5fa5afe28fcb8114daca78663d05f832a197d",
+    "fullSetupSizeBytes":  126799115,
+    "minPatchFrom":  "1.3.0",
+    "forceFullUpdate":  false
+}
